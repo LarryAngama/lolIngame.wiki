@@ -20,3 +20,13 @@ Main features:
 
 
 Please find under some screenShot of the application.
+
+![Application home page](https://github.com/LarryAngama/lolIngame/blob/master/Images/accueil.png)
+
+![Display favorites](https://github.com/LarryAngama/lolIngame/blob/master/Images/fav.png)
+
+![See current match](https://github.com/LarryAngama/lolIngame/blob/master/Images/match.png)
+
+![Display previous game statistics](https://github.com/LarryAngama/lolIngame/blob/master/Images/stats.png)
+
+![Display current streaming on Twitch](https://github.com/LarryAngama/lolIngame/blob/master/Images/twitch.png)
