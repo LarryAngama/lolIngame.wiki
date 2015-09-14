@@ -14,9 +14,9 @@ The integration of streaming live Twitch you can one-click access to your favori
 Added and managed friends and enemies as favorites to access statistics with one click ."
 
 Main features:
--Displays statistics of your game League of Legends
--Showing live streaming Twitch of the best players
--Showing live streaming Twitch of the best players
+- Displays statistics of your game League of Legends
+- Showing live streaming Twitch of the best players
+- Showing live streaming Twitch of the best players
 
 
 Please find under some screenShot of the application.
